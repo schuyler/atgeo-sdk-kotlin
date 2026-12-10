@@ -1,8 +1,8 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 coroutines = "1.11.0"
-serialization = "1.12.0"
-junit = "5.14.4"
+serialization = "1.13.0"
+junit = "5.14.5"
 animalsniffer = "2.0.1"
 gummy-bears = "0.16.0"
 # android-sample/ only; it imports this catalog so both builds share one Kotlin version.
